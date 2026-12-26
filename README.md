@@ -4,6 +4,8 @@
 
 <img src="assets/kpis.svg" alt="GPA 3.7, 130+ training hours, 1st place Data Analysis Challenge, 10 case files" width="100%">
 
+<img src="assets/quotes.svg" alt="Rotating Michael Scott and Jim Halpert quotes, each translated into analytics" width="100%">
+
 I take messy data, clean it, model it, and then try to say what it means in one sentence a manager would repeat in a meeting. Third-year CS & AI student at Benha University, based in Cairo, looking for a data analyst internship (remote, hybrid or on-site).
 
 <img src="assets/h-stack.svg" alt="Desk supplies" width="100%">
